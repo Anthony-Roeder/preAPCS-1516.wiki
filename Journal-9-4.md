@@ -1,0 +1,1 @@
+Algorithm art is something that I believe is a great way to show your art skills in computer science. Something I hope to create is something unique or something that can prove I know my way with both computers and the arts.
